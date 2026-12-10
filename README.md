@@ -1,14 +1,28 @@
-#  Holy Scripture Explorer (Bible API in PHP)
+# Holy Scripture Explorer
 
-##  Objective
-This project is a simple **PHP web application** that fetches and displays Bible verses using the [Bible API](https://bible-api.com/).  
-It demonstrates how to make HTTP requests, handle JSON data, manage session-based caching, and design an elegant user interface with pure HTML and CSS.
+A PHP web application that retrieves Bible passages from the [Bible API](https://bible-api.com/) and presents them in a simple reading interface.
 
+## Features
+- Select a Bible book, chapter, verse and translation.
+- Retrieve passages using HTTP requests and JSON responses.
+- Cache recent results in the PHP session to avoid repeated requests.
+- Display useful feedback for invalid references or network failures.
 
-##  How to Run the Project
-1. Download or clone this repository.
-2. Place the project folder inside your local server directory:
-3. Create a folder inside htdocs named: 'Alcebar-BibleApi'
-   - XAMPP: `C:\xampp\htdocs\Alcebar-BibleAPI\` 
-4. Start your Apache server.
-5. Open your browser and go to:http://localhost/Alcebar-BibleApi/index.php
+## Technology
+PHP, cURL, HTML, CSS, sessions and the public Bible API.
+
+## Getting started
+Requirements: PHP with cURL enabled and an internet connection.
+
+From the repository directory:
+
+```bash
+php -S localhost:8000
+```
+
+Open http://localhost:8000/index.php. Alternatively, place the repository in XAMPP's `htdocs` directory, start Apache and open the corresponding local URL.
+
+## Project structure
+`index.php` contains the request handling, session cache, and page interface.
+
+**Author:** [Charles Alcebar](https://github.com/eywrungg)
